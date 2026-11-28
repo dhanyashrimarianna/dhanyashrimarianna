@@ -1,5 +1,7 @@
 # 💫 About Me:
-I am currently working on data analysis projects<br>I am open to collaboration on projects that would be beneficial for my resume or CV for roles such as an analyst <br>
+Hi, I’m Dhanyashri Marianna. I’m an MS Data Science student at Stony Brook University, graduating in May 2027. I use SQL, Python, and Power BI to study customer behavior and help teams decide what to do next.
+
+In my Olist e-commerce analysis, I investigated why customers rarely placed a second order. Late deliveries were linked to much lower review scores, but the difference in repeat purchases was small. That finding led me to propose testing reminders tailored to the customer’s purchase category.<br>
 
 
 ## 🌐 Socials:
